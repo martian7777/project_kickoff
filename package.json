@@ -1,0 +1,40 @@
+{
+  "name": "project-kickoff",
+  "displayName": "Project Kickoff",
+  "description": "Authenticate with GitHub, init & push a repo, create a Projects V2 Kanban board, and sync local TODOs as issues — all in one command.",
+  "version": "0.1.0",
+  "publisher": "project-kickoff",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "SCM Providers",
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "projectKickoff.initializeAndSync",
+        "title": "Project Kickoff: Initialize & Sync All"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts"
+  },
+  "dependencies": {
+    "@octokit/graphql": "^7.1.0",
+    "@octokit/rest": "^20.1.1",
+    "simple-git": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.5"
+  }
+}
